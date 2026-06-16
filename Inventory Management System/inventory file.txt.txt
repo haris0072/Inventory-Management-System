@@ -1,0 +1,10 @@
+Product ID: P101
+Product Name: Layz
+Product Catagory: a
+Product Price: 50
+Product Quantity: 10
+Product ID: P105
+Product Name: Milk
+Product Catagory: b
+Product Price: 350
+Product Quantity: 50
